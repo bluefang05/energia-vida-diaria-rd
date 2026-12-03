@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title desc">
+  <title id="title">Estudiantes exploran energia cotidiana</title>
+  <desc id="desc">Ilustracion original de dos estudiantes conversando en una mesa con una lampara, un cuaderno y hojas; alrededor aparecen el sol y una casa.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dff2dc"/><stop offset="1" stop-color="#f7f4df"/></linearGradient><linearGradient id="table" x2="0" y2="1"><stop stop-color="#d8885c"/><stop offset="1" stop-color="#bc6546"/></linearGradient></defs>
+  <rect x="20" y="18" width="680" height="520" rx="150" fill="url(#sky)"/>
+  <circle cx="572" cy="108" r="49" fill="#f2bd63"/><path d="M480 113h-45m274 0h-45m-92-92v-30m0 244v-35m65-111 32-30m-188 0 32 30m125 126 28 30m-182 0 28-30" stroke="#dd914b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M83 294 168 222l86 72v131H83z" fill="#f9fff2" stroke="#31594c" stroke-width="7" stroke-linejoin="round"/><path d="M70 298l98-87 99 87" fill="#d9784d" stroke="#31594c" stroke-width="9" stroke-linejoin="round"/><rect x="116" y="320" width="45" height="52" rx="5" fill="#bce4d8"/><path d="M139 320v52m-23-26h45" stroke="#31594c" stroke-width="4"/><rect x="189" y="337" width="31" height="88" rx="5" fill="#31594c"/>
+  <path d="M330 196v96m-27-3h55l-15 31h-25z" fill="#f3bd63" stroke="#31594c" stroke-width="6" stroke-linejoin="round"/><path d="M302 291h58m-29 30v40m-33 0h66" stroke="#31594c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M105 431h520l-40 48H145z" fill="url(#table)"/><path d="M170 477v59m384-59v59" stroke="#31594c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M260 408q-9-80 49-86 53 3 52 86" fill="#eaa06e" stroke="#31594c" stroke-width="7"/><circle cx="310" cy="298" r="34" fill="#70483d"/><path d="M276 300q2-47 37-39 26 4 30 37-25-17-67 2" fill="#31594c"/>
+  <path d="M395 414q-8-86 53-89 58 3 53 89" fill="#74a994" stroke="#31594c" stroke-width="7"/><circle cx="449" cy="299" r="34" fill="#be7856"/><path d="M415 300q0-46 37-40 27 4 30 36-28-15-67 4" fill="#342f37"/>
+  <rect x="274" y="391" width="115" height="17" rx="8" transform="rotate(-8 274 391)" fill="#fff8df" stroke="#31594c" stroke-width="4"/><path d="m289 387 44-6m-41 16 35-5" stroke="#88a497" stroke-width="3"/>
+  <path d="M550 370q21-47 50-22-10 45-50 22zm16 6q-11-40-38-25 5 37 38 25z" fill="#72a76a" stroke="#31594c" stroke-width="4"/><path d="M566 370v52" stroke="#31594c" stroke-width="5"/>
+  <path d="M271 173q63-38 112 0m-106 16q58-27 102 0" fill="none" stroke="#78aa8c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+</svg>
